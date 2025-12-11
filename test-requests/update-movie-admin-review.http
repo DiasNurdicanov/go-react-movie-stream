@@ -1,0 +1,7 @@
+PATCH http://localhost:8080/movies/tt0111161/review HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJVc2VySUQiOiI2OTM5NGRjYTVmNjM3ZTkxOWZhMjcxYzMiLCJGaXJzdE5hbWUiOiJDcmFpZyIsIkxhc3ROYW1lIjoiRGVudG9uIiwiRW1haWwiOiJjcmFpZ2RlbnRvbkBob3RtYWlsLmNvbSIsIlJvbGUiOiJVU0VSIiwiaXNzIjoiTWFnaWNTdHJlYW0iLCJleHAiOjE3NjU1MzI0MzksImlhdCI6MTc2NTQ0NjAzOX0.j_kn-PuvfIdZXB4CLALGGGMA1iNvhSjnVL0H_SMlL2Q
+
+{
+  "admin_review": "I don't really like this movie"
+}

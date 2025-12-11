@@ -1,0 +1,25 @@
+POST http://localhost:8080/movies HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJVc2VySUQiOiI2OTM5NGRjYTVmNjM3ZTkxOWZhMjcxYzMiLCJGaXJzdE5hbWUiOiJDcmFpZyIsIkxhc3ROYW1lIjoiRGVudG9uIiwiRW1haWwiOiJjcmFpZ2RlbnRvbkBob3RtYWlsLmNvbSIsIlJvbGUiOiJVU0VSIiwiaXNzIjoiTWFnaWNTdHJlYW0iLCJleHAiOjE3NjU0NjY0NzAsImlhdCI6MTc2NTM4MDA3MH0.WE7QCt_Xp94YzmnCP8V3CM7UD81Kh8IDhlkwzuHLWTE
+
+ {
+  "imdb_id": "tt0102034",
+  "title": "Highlander 2: The Quickening",
+  "poster_path": "https://image.tmdb.org/t/p/original/gFPIgpwtnsiq6AG5HlgOzK1TNke.jpg",
+  "youtube_id": "pRgJVvoihCQ",
+  "genre": [
+    {
+      "genre_id": 6,
+      "genre_name": "Sci-fi"
+    },
+    {
+      "genre_id": 4,
+      "genre_name": "Fantasy"
+    }
+  ],
+  "admin_review": "",
+  "ranking": {
+    "ranking_value": 4,
+    "ranking_name": "bad"
+  }
+}
